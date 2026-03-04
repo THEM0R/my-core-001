@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Document</title>
+</head>
+<body>
+
+<style>
+  .ui-widget-overlay {
+    background: black;
+    opacity: 0.5;
+    filter: alpha(opacity = 50);
+    position: absolute;
+    top: 0;
+    left: 0;
+   }
+</style>
+<div class='ui-widget-overlay'></div>
+<div class='dialog' title='Heading!'>Some Message!</div>
+
+<script src="https://code.jquery.com/jquery-1.12.4.js"></script>
+<script src="https://code.jquery.com/ui/1.12.1/jquery-ui.js"></script>
+<script type='text/javascript'>
+$(document).ready(function(){
+
+  $(".dialog").click(function(){
+    $('.ui-widget-overlay').hide().fadeIn();        
+    $("div.dialog").dialog({
+        resizable: false,
+        close: function(){
+            $('.ui-widget-overlay').hide();
+        },
+        show: "fade",
+        hide: "fade" 
+    });
+    $(".ui-dialog").fadeIn();
+    return false;
+  });
+  $(".ui-widget-overlay").click(function(){
+    $(this).hide();
+    $(".ui-dialog").hide();
+  });
+  
+
+)};
+</script>
+</body>
+</html>

@@ -1,0 +1,284 @@
+/* Please do not use this import in production. You could download this font from here https://fontstorage.com/font/ubuntu */
+@import "http://fonts.fontstorage.com/import/ubuntu.css";
+/*
+	Ubuntu, 300, 300 italic, 400, 400 italic, 500, 500 italic, 700, 700 italic
+*/
+* {
+	margin: 0;
+	padding: 0;
+
+	outline: none;
+	text-decoration: none;
+
+	font-family: 'ubuntu', arial;
+	list-style: none;
+}
+
+body {
+
+	background: #ddd url(../img/nxnx1i.jpg) top center;
+
+}
+
+#wrapper {
+	
+	overflow: hidden;
+	background-color: #f1f1f1;
+	width: 980px;
+	height: auto;
+	margin: 50px auto;
+	box-shadow: 0px 1px 3px rgba(0,0,0,.60);
+
+}
+
+header {
+	
+	width: 940px;
+	background-color: #333;
+	height: 60px;
+	line-height: 60px;
+	padding-left: 20px;
+	padding-right: 20px;
+	display: inline-block;
+
+}
+
+.head-left{
+	float: left;
+}
+
+.head-right{
+	float: right;
+}
+
+header a {
+
+	color: white;
+
+}
+.menu-head a{display: block;}
+.menu-head a:hover {
+
+	color: red;
+	
+}
+.menu-head a.slavik:hover {
+
+	/*text-decoration: underline;*/
+	color: red;
+	
+}
+
+#content {
+
+	padding: 20px;
+
+}
+
+.leftbar {
+	width: 260px;
+	max-width: 300px;
+	float: left;
+	outline: 1px solid black;
+	padding: 20px;
+	display: inline-block;
+
+}
+
+.slavik {color: red}
+
+.cat_menu ul {
+	padding-left: 10px;
+}
+
+.cat_menu ul li {
+	padding-left: 10px;
+}
+
+
+input[type=submit] {
+
+	padding: 5px 8px 5px 8px;
+
+}
+input[type=text],input[type=password] {
+
+	padding: 5px 8px 5px 8px;
+
+}
+
+select {
+
+	padding: 5px 8px 5px 8px;
+
+}
+
+.bread_crumbs {
+
+	padding: 20px;
+	width: 900px;
+	float: left;
+	outline: 1px solid black;
+	margin-bottom: 20px;
+
+}
+
+.bread_crumbs2 {
+
+	padding: 20px;
+	width: 580px;
+	float: right;
+	outline: 1px solid black;
+	margin-bottom: 20px;
+
+}
+
+.content {
+	
+	padding: 20px;
+	width: 580px;
+	float: right;
+	outline: 1px solid black;
+
+}
+
+/*products*/
+.block-products{
+	width: 640px;
+	float: right;
+	margin-right: -20px;
+	
+}
+.products {
+
+	width: 193px;
+	height: 330px;
+	margin-right: 20px;
+	margin-bottom: 20px;
+	overflow: hidden;
+	display: block;
+	float: left;
+	outline: 1px solid black;
+
+}
+
+.products img {
+	width: 193px;
+	max-height: 280px;
+}
+
+p.product-title{
+	
+	padding: 5px 10px 5px 10px;
+	color: #111;
+}
+
+/*products*/
+
+.count {
+
+	float: left;
+	margin-left: 20px;
+	margin-bottom: 20px;
+}
+
+
+.poster-star img{
+
+	width: 180px;
+	float: left;
+	padding-right: 15px;
+}
+
+
+.menu-head {
+	
+	float: left;
+	margin-left: 30px;
+	font-size: 18px;
+	line-height: 65px;
+
+}
+
+.menu-head li{
+	
+	margin-right: 20px;
+	list-style: none;
+	display: block;
+	float: left;
+}
+
+footer {
+	
+	width: 980px;
+	display: block;
+	background-color: #333;
+	float: left;
+	margin-top: 50px;
+
+}
+
+footer a {
+	color: white;
+}
+/* comments */
+.comment{
+	margin-bottom: 30px;
+	word-wrap: break-word;
+}
+.comment ul {
+	padding-left: 10px;
+}
+.comment ul li{
+	margin-bottom: 10px;
+	margin-top: 10px;
+}
+.comment-content{
+
+	border-bottom: 1px solid #333;
+	border-left: 1px solid #333;
+	padding-bottom: 10px;
+	padding-left: 10px;
+	padding-right: 5px;
+	padding-top: 5px;
+	margin-bottom: 10px;
+
+}
+.manager {
+	
+	border-color: red;
+
+}
+.comment-met {
+	margin-bottom: 5px;
+}
+
+
+.form label{
+	width: 120px;
+	display: block;
+}
+
+.ui-widget-overlay {
+  background: #000
+  opacity: .75
+}
+
+.reply {
+	margin-top: 5px;
+	cursor: pointer;
+	color: #888;
+	text-decoration: underline;
+}
+/* comments */
+
+.stop-scrolling {
+  height: 100%;
+  overflow: hidden;
+  margin-right: 15px;
+}
+.errors{
+	color: red;
+}
+
+#losspass{display: none;}
